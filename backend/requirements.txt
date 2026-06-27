@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+opencv-python
+ultralytics
+numpy
+python-multipart
+facenet-pytorch
+pillow
